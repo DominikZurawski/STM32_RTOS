@@ -1,0 +1,6 @@
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles/FreeRTOS_Projects.dir
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles/edit_cache.dir
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles/rebuild_cache.dir
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/edit_cache.dir
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/rebuild_cache.dir
