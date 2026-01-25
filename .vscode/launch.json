@@ -7,17 +7,44 @@
             "request": "launch",
             "servertype": "openocd",
             "cwd": "${workspaceFolder}",
-            "executable": "${workspaceFolder}/build/RTC_Date_Time.elf",
+            "executable": "${workspaceFolder}/build/FreeRTOS_Projects.elf",
             "configFiles": [
                 "interface/stlink.cfg",
                 "target/stm32l4x.cfg"
             ],
-            "openOCDLaunchCommands": [
-                "transport select hla_swd",
-                "reset_config srst_only srst_nogate connect_assert_srst"
+            "serverArgs": [
+                "-c", "init" 
             ],
             "runToEntryPoint": "main",
             "showDevDebugOutput": "none",
+            "gdbPath": "/usr/bin/arm-none-eabi-gdb",
+            
+            "swoConfig": {
+                "enabled": true,
+                "cpuFrequency": 4000000,   
+                "swoFrequency": 2000000,
+                "source": "probe",
+                "decoders": [
+                    {
+                        "label": "ITM Port 0",
+                        "type": "console",
+                        "port": 0,
+                        "encoding": "ascii"
+                    }
+                ]
+            }
+        },
+        {
+            "name": "Attach (OpenOCD)",
+            "type": "cortex-debug",
+            "request": "attach",
+            "servertype": "openocd",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/build/FreeRTOS_Projects.elf",
+            "configFiles": [
+                "interface/stlink.cfg",
+                "target/stm32l4x.cfg"
+            ],
             "gdbPath": "/usr/bin/arm-none-eabi-gdb"
         }
     ]

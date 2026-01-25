@@ -142,13 +142,13 @@ STM32_Drivers/fast:
 	$(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build
 .PHONY : STM32_Drivers/fast
 
-Core/Src/main.o: Core/Src/main.c.o
-.PHONY : Core/Src/main.o
+Core/Src/main.obj: Core/Src/main.c.obj
+.PHONY : Core/Src/main.obj
 
 # target to build an object file
-Core/Src/main.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.o
-.PHONY : Core/Src/main.c.o
+Core/Src/main.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.obj
+.PHONY : Core/Src/main.c.obj
 
 Core/Src/main.i: Core/Src/main.c.i
 .PHONY : Core/Src/main.i
@@ -166,13 +166,13 @@ Core/Src/main.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.s
 .PHONY : Core/Src/main.c.s
 
-Core/Src/stm32l4xx_hal_msp.o: Core/Src/stm32l4xx_hal_msp.c.o
-.PHONY : Core/Src/stm32l4xx_hal_msp.o
+Core/Src/stm32l4xx_hal_msp.obj: Core/Src/stm32l4xx_hal_msp.c.obj
+.PHONY : Core/Src/stm32l4xx_hal_msp.obj
 
 # target to build an object file
-Core/Src/stm32l4xx_hal_msp.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.o
-.PHONY : Core/Src/stm32l4xx_hal_msp.c.o
+Core/Src/stm32l4xx_hal_msp.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.obj
+.PHONY : Core/Src/stm32l4xx_hal_msp.c.obj
 
 Core/Src/stm32l4xx_hal_msp.i: Core/Src/stm32l4xx_hal_msp.c.i
 .PHONY : Core/Src/stm32l4xx_hal_msp.i
@@ -190,13 +190,13 @@ Core/Src/stm32l4xx_hal_msp.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.s
 .PHONY : Core/Src/stm32l4xx_hal_msp.c.s
 
-Core/Src/stm32l4xx_hal_timebase_tim.o: Core/Src/stm32l4xx_hal_timebase_tim.c.o
-.PHONY : Core/Src/stm32l4xx_hal_timebase_tim.o
+Core/Src/stm32l4xx_hal_timebase_tim.obj: Core/Src/stm32l4xx_hal_timebase_tim.c.obj
+.PHONY : Core/Src/stm32l4xx_hal_timebase_tim.obj
 
 # target to build an object file
-Core/Src/stm32l4xx_hal_timebase_tim.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.o
-.PHONY : Core/Src/stm32l4xx_hal_timebase_tim.c.o
+Core/Src/stm32l4xx_hal_timebase_tim.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.obj
+.PHONY : Core/Src/stm32l4xx_hal_timebase_tim.c.obj
 
 Core/Src/stm32l4xx_hal_timebase_tim.i: Core/Src/stm32l4xx_hal_timebase_tim.c.i
 .PHONY : Core/Src/stm32l4xx_hal_timebase_tim.i
@@ -214,13 +214,13 @@ Core/Src/stm32l4xx_hal_timebase_tim.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.s
 .PHONY : Core/Src/stm32l4xx_hal_timebase_tim.c.s
 
-Core/Src/stm32l4xx_it.o: Core/Src/stm32l4xx_it.c.o
-.PHONY : Core/Src/stm32l4xx_it.o
+Core/Src/stm32l4xx_it.obj: Core/Src/stm32l4xx_it.c.obj
+.PHONY : Core/Src/stm32l4xx_it.obj
 
 # target to build an object file
-Core/Src/stm32l4xx_it.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.o
-.PHONY : Core/Src/stm32l4xx_it.c.o
+Core/Src/stm32l4xx_it.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.obj
+.PHONY : Core/Src/stm32l4xx_it.c.obj
 
 Core/Src/stm32l4xx_it.i: Core/Src/stm32l4xx_it.c.i
 .PHONY : Core/Src/stm32l4xx_it.i
@@ -238,13 +238,13 @@ Core/Src/stm32l4xx_it.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.s
 .PHONY : Core/Src/stm32l4xx_it.c.s
 
-Core/Src/syscalls.o: Core/Src/syscalls.c.o
-.PHONY : Core/Src/syscalls.o
+Core/Src/syscalls.obj: Core/Src/syscalls.c.obj
+.PHONY : Core/Src/syscalls.obj
 
 # target to build an object file
-Core/Src/syscalls.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.o
-.PHONY : Core/Src/syscalls.c.o
+Core/Src/syscalls.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.obj
+.PHONY : Core/Src/syscalls.c.obj
 
 Core/Src/syscalls.i: Core/Src/syscalls.c.i
 .PHONY : Core/Src/syscalls.i
@@ -262,13 +262,13 @@ Core/Src/syscalls.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.s
 .PHONY : Core/Src/syscalls.c.s
 
-ThirdParty/FreeRTOS/event_groups.o: ThirdParty/FreeRTOS/event_groups.c.o
-.PHONY : ThirdParty/FreeRTOS/event_groups.o
+ThirdParty/FreeRTOS/event_groups.obj: ThirdParty/FreeRTOS/event_groups.c.obj
+.PHONY : ThirdParty/FreeRTOS/event_groups.obj
 
 # target to build an object file
-ThirdParty/FreeRTOS/event_groups.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.o
-.PHONY : ThirdParty/FreeRTOS/event_groups.c.o
+ThirdParty/FreeRTOS/event_groups.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.obj
+.PHONY : ThirdParty/FreeRTOS/event_groups.c.obj
 
 ThirdParty/FreeRTOS/event_groups.i: ThirdParty/FreeRTOS/event_groups.c.i
 .PHONY : ThirdParty/FreeRTOS/event_groups.i
@@ -286,13 +286,13 @@ ThirdParty/FreeRTOS/event_groups.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.s
 .PHONY : ThirdParty/FreeRTOS/event_groups.c.s
 
-ThirdParty/FreeRTOS/list.o: ThirdParty/FreeRTOS/list.c.o
-.PHONY : ThirdParty/FreeRTOS/list.o
+ThirdParty/FreeRTOS/list.obj: ThirdParty/FreeRTOS/list.c.obj
+.PHONY : ThirdParty/FreeRTOS/list.obj
 
 # target to build an object file
-ThirdParty/FreeRTOS/list.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.o
-.PHONY : ThirdParty/FreeRTOS/list.c.o
+ThirdParty/FreeRTOS/list.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.obj
+.PHONY : ThirdParty/FreeRTOS/list.c.obj
 
 ThirdParty/FreeRTOS/list.i: ThirdParty/FreeRTOS/list.c.i
 .PHONY : ThirdParty/FreeRTOS/list.i
@@ -310,13 +310,13 @@ ThirdParty/FreeRTOS/list.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.s
 .PHONY : ThirdParty/FreeRTOS/list.c.s
 
-ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.o: ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.o
-.PHONY : ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.o
+ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.obj: ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.obj
+.PHONY : ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.obj
 
 # target to build an object file
-ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.o
-.PHONY : ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.o
+ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.obj
+.PHONY : ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.obj
 
 ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.i: ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.i
 .PHONY : ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.i
@@ -334,13 +334,13 @@ ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.s
 .PHONY : ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.s
 
-ThirdParty/FreeRTOS/portable/MemMang/heap_4.o: ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.o
-.PHONY : ThirdParty/FreeRTOS/portable/MemMang/heap_4.o
+ThirdParty/FreeRTOS/portable/MemMang/heap_4.obj: ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.obj
+.PHONY : ThirdParty/FreeRTOS/portable/MemMang/heap_4.obj
 
 # target to build an object file
-ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.o
-.PHONY : ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.o
+ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.obj
+.PHONY : ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.obj
 
 ThirdParty/FreeRTOS/portable/MemMang/heap_4.i: ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.i
 .PHONY : ThirdParty/FreeRTOS/portable/MemMang/heap_4.i
@@ -358,13 +358,13 @@ ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.s
 .PHONY : ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.s
 
-ThirdParty/FreeRTOS/queue.o: ThirdParty/FreeRTOS/queue.c.o
-.PHONY : ThirdParty/FreeRTOS/queue.o
+ThirdParty/FreeRTOS/queue.obj: ThirdParty/FreeRTOS/queue.c.obj
+.PHONY : ThirdParty/FreeRTOS/queue.obj
 
 # target to build an object file
-ThirdParty/FreeRTOS/queue.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.o
-.PHONY : ThirdParty/FreeRTOS/queue.c.o
+ThirdParty/FreeRTOS/queue.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.obj
+.PHONY : ThirdParty/FreeRTOS/queue.c.obj
 
 ThirdParty/FreeRTOS/queue.i: ThirdParty/FreeRTOS/queue.c.i
 .PHONY : ThirdParty/FreeRTOS/queue.i
@@ -382,13 +382,13 @@ ThirdParty/FreeRTOS/queue.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.s
 .PHONY : ThirdParty/FreeRTOS/queue.c.s
 
-ThirdParty/FreeRTOS/tasks.o: ThirdParty/FreeRTOS/tasks.c.o
-.PHONY : ThirdParty/FreeRTOS/tasks.o
+ThirdParty/FreeRTOS/tasks.obj: ThirdParty/FreeRTOS/tasks.c.obj
+.PHONY : ThirdParty/FreeRTOS/tasks.obj
 
 # target to build an object file
-ThirdParty/FreeRTOS/tasks.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.o
-.PHONY : ThirdParty/FreeRTOS/tasks.c.o
+ThirdParty/FreeRTOS/tasks.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.obj
+.PHONY : ThirdParty/FreeRTOS/tasks.c.obj
 
 ThirdParty/FreeRTOS/tasks.i: ThirdParty/FreeRTOS/tasks.c.i
 .PHONY : ThirdParty/FreeRTOS/tasks.i
@@ -406,13 +406,13 @@ ThirdParty/FreeRTOS/tasks.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.s
 .PHONY : ThirdParty/FreeRTOS/tasks.c.s
 
-ThirdParty/FreeRTOS/timers.o: ThirdParty/FreeRTOS/timers.c.o
-.PHONY : ThirdParty/FreeRTOS/timers.o
+ThirdParty/FreeRTOS/timers.obj: ThirdParty/FreeRTOS/timers.c.obj
+.PHONY : ThirdParty/FreeRTOS/timers.obj
 
 # target to build an object file
-ThirdParty/FreeRTOS/timers.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.o
-.PHONY : ThirdParty/FreeRTOS/timers.c.o
+ThirdParty/FreeRTOS/timers.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.obj
+.PHONY : ThirdParty/FreeRTOS/timers.c.obj
 
 ThirdParty/FreeRTOS/timers.i: ThirdParty/FreeRTOS/timers.c.i
 .PHONY : ThirdParty/FreeRTOS/timers.i
@@ -430,13 +430,13 @@ ThirdParty/FreeRTOS/timers.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.s
 .PHONY : ThirdParty/FreeRTOS/timers.c.s
 
-startup_stm32l476xx.o: startup_stm32l476xx.s.o
-.PHONY : startup_stm32l476xx.o
+startup_stm32l476xx.obj: startup_stm32l476xx.s.obj
+.PHONY : startup_stm32l476xx.obj
 
 # target to build an object file
-startup_stm32l476xx.s.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/startup_stm32l476xx.s.o
-.PHONY : startup_stm32l476xx.s.o
+startup_stm32l476xx.s.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/startup_stm32l476xx.s.obj
+.PHONY : startup_stm32l476xx.s.obj
 
 # Help Target
 help:
@@ -448,43 +448,43 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... FreeRTOS_Projects"
 	@echo "... STM32_Drivers"
-	@echo "... Core/Src/main.o"
+	@echo "... Core/Src/main.obj"
 	@echo "... Core/Src/main.i"
 	@echo "... Core/Src/main.s"
-	@echo "... Core/Src/stm32l4xx_hal_msp.o"
+	@echo "... Core/Src/stm32l4xx_hal_msp.obj"
 	@echo "... Core/Src/stm32l4xx_hal_msp.i"
 	@echo "... Core/Src/stm32l4xx_hal_msp.s"
-	@echo "... Core/Src/stm32l4xx_hal_timebase_tim.o"
+	@echo "... Core/Src/stm32l4xx_hal_timebase_tim.obj"
 	@echo "... Core/Src/stm32l4xx_hal_timebase_tim.i"
 	@echo "... Core/Src/stm32l4xx_hal_timebase_tim.s"
-	@echo "... Core/Src/stm32l4xx_it.o"
+	@echo "... Core/Src/stm32l4xx_it.obj"
 	@echo "... Core/Src/stm32l4xx_it.i"
 	@echo "... Core/Src/stm32l4xx_it.s"
-	@echo "... Core/Src/syscalls.o"
+	@echo "... Core/Src/syscalls.obj"
 	@echo "... Core/Src/syscalls.i"
 	@echo "... Core/Src/syscalls.s"
-	@echo "... ThirdParty/FreeRTOS/event_groups.o"
+	@echo "... ThirdParty/FreeRTOS/event_groups.obj"
 	@echo "... ThirdParty/FreeRTOS/event_groups.i"
 	@echo "... ThirdParty/FreeRTOS/event_groups.s"
-	@echo "... ThirdParty/FreeRTOS/list.o"
+	@echo "... ThirdParty/FreeRTOS/list.obj"
 	@echo "... ThirdParty/FreeRTOS/list.i"
 	@echo "... ThirdParty/FreeRTOS/list.s"
-	@echo "... ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.o"
+	@echo "... ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.obj"
 	@echo "... ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.i"
 	@echo "... ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.s"
-	@echo "... ThirdParty/FreeRTOS/portable/MemMang/heap_4.o"
+	@echo "... ThirdParty/FreeRTOS/portable/MemMang/heap_4.obj"
 	@echo "... ThirdParty/FreeRTOS/portable/MemMang/heap_4.i"
 	@echo "... ThirdParty/FreeRTOS/portable/MemMang/heap_4.s"
-	@echo "... ThirdParty/FreeRTOS/queue.o"
+	@echo "... ThirdParty/FreeRTOS/queue.obj"
 	@echo "... ThirdParty/FreeRTOS/queue.i"
 	@echo "... ThirdParty/FreeRTOS/queue.s"
-	@echo "... ThirdParty/FreeRTOS/tasks.o"
+	@echo "... ThirdParty/FreeRTOS/tasks.obj"
 	@echo "... ThirdParty/FreeRTOS/tasks.i"
 	@echo "... ThirdParty/FreeRTOS/tasks.s"
-	@echo "... ThirdParty/FreeRTOS/timers.o"
+	@echo "... ThirdParty/FreeRTOS/timers.obj"
 	@echo "... ThirdParty/FreeRTOS/timers.i"
 	@echo "... ThirdParty/FreeRTOS/timers.s"
-	@echo "... startup_stm32l476xx.o"
+	@echo "... startup_stm32l476xx.obj"
 .PHONY : help
 
 

@@ -21,6 +21,11 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
+#include <stdio.h>
+#include "FreeRTOS.h"
+#include "task.h"
+// extern void initialise_monitor_handles(void);
+
 
 /* USER CODE END Includes */
 
@@ -48,7 +53,8 @@
 /* Private function prototypes -----------------------------------------------*/
 void SystemClock_Config(void);
 /* USER CODE BEGIN PFP */
-
+static void task1_handler(void* parameters);
+static void task2_handler(void* parameters);
 /* USER CODE END PFP */
 
 /* Private user code ---------------------------------------------------------*/
@@ -64,6 +70,10 @@ int main(void)
 {
 
   /* USER CODE BEGIN 1 */
+  // initialise_monitor_handles();
+  TaskHandle_t task1_handle;
+  TaskHandle_t task2_handle; 
+  BaseType_t status;
 
   /* USER CODE END 1 */
 
@@ -85,6 +95,39 @@ int main(void)
 
   /* Initialize all configured peripherals */
   /* USER CODE BEGIN 2 */
+
+// 1. Włącz zegar dla portu B (tam jest pin PB3)
+__HAL_RCC_GPIOB_CLK_ENABLE();
+
+// 2. Skonfiguruj PB3 jako funkcję alternatywną (AF0 = TRACE/SWO dla STM32L4)
+GPIO_InitTypeDef GPIO_InitStruct = {0};
+GPIO_InitStruct.Pin = GPIO_PIN_3;
+GPIO_InitStruct.Mode = GPIO_MODE_AF_PP;  // Alternate Function Push-Pull
+GPIO_InitStruct.Pull = GPIO_NOPULL;
+GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_VERY_HIGH; // Ważne dla szybkiej transmisji
+GPIO_InitStruct.Alternate = GPIO_AF0_TRACE; // Przypisanie funkcji TRACE
+HAL_GPIO_Init(GPIOB, &GPIO_InitStruct);
+
+// Włączenie TRCENA w DEMCR (Debug Exception and Monitor Control Register)
+*((volatile uint32_t*) 0xE000EDFC) |= 0x01000000; 
+*((volatile uint32_t*) 0xE0000FB0) = 0xC5ACCE55; 
+*((volatile uint32_t*) 0xE0000E00) = 0xFFFFFFFF; 
+
+
+
+    status = xTaskCreate(task1_handler, "Task-1", 200, "Hello world from Task-1", 2, &task1_handle);
+
+    configASSERT(status == pdPASS);
+
+    status = xTaskCreate(task2_handler, "Task-2", 200, "Hello world from Task-2", 2, &task2_handle);
+
+    configASSERT(status == pdPASS);
+
+    //start the freeRTOS scheduler
+    vTaskStartScheduler();
+
+    //if the control comes here, then the launch of the scheduler has failed due to
+    //insufficient memory in heap
 
   /* USER CODE END 2 */
 
@@ -145,6 +188,24 @@ void SystemClock_Config(void)
 
 /* USER CODE BEGIN 4 */
 
+static void task1_handler(void* parameters)
+{
+    while(1)
+    {
+        printf("%s\n", (char*)parameters);
+        taskYIELD();
+    }
+}
+
+static void task2_handler(void* parameters)
+{
+    while(1)
+    {
+        printf("%s\n", (char*)parameters);
+        taskYIELD();
+
+    }
+}
 /* USER CODE END 4 */
 
 /**

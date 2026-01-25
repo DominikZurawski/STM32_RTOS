@@ -130,13 +130,13 @@ STM32_Drivers/fast:
 	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build
 .PHONY : STM32_Drivers/fast
 
-__/__/Core/Src/system_stm32l4xx.o: __/__/Core/Src/system_stm32l4xx.c.o
-.PHONY : __/__/Core/Src/system_stm32l4xx.o
+__/__/Core/Src/system_stm32l4xx.obj: __/__/Core/Src/system_stm32l4xx.c.obj
+.PHONY : __/__/Core/Src/system_stm32l4xx.obj
 
 # target to build an object file
-__/__/Core/Src/system_stm32l4xx.c.o:
-	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32l4xx.c.o
-.PHONY : __/__/Core/Src/system_stm32l4xx.c.o
+__/__/Core/Src/system_stm32l4xx.c.obj:
+	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32l4xx.c.obj
+.PHONY : __/__/Core/Src/system_stm32l4xx.c.obj
 
 __/__/Core/Src/system_stm32l4xx.i: __/__/Core/Src/system_stm32l4xx.c.i
 .PHONY : __/__/Core/Src/system_stm32l4xx.i
@@ -154,13 +154,13 @@ __/__/Core/Src/system_stm32l4xx.c.s:
 	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32l4xx.c.s
 .PHONY : __/__/Core/Src/system_stm32l4xx.c.s
 
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.o: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.obj: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.obj
 
 # target to build an object file
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.c.o:
-	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.c.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.c.obj:
+	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.c.obj
 
 __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.i: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.c.i
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.i
@@ -178,13 +178,13 @@ __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.c.s:
 	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.c.s
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.c.s
 
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.o: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.obj: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.obj
 
 # target to build an object file
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.c.o:
-	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.c.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.c.obj:
+	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.c.obj
 
 __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.i: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.c.i
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.i
@@ -202,13 +202,13 @@ __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.c.s:
 	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.c.s
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.c.s
 
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.o: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.obj: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.obj
 
 # target to build an object file
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.c.o:
-	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.c.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.c.obj:
+	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.c.obj
 
 __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.i: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.c.i
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.i
@@ -226,13 +226,13 @@ __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.c.s:
 	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.c.s
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.c.s
 
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.o: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.obj: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.obj
 
 # target to build an object file
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c.o:
-	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c.obj:
+	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c.obj
 
 __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.i: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c.i
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.i
@@ -250,13 +250,13 @@ __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c.s:
 	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c.s
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c.s
 
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.o: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.obj: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.obj
 
 # target to build an object file
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.c.o:
-	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.c.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.c.obj:
+	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.c.obj
 
 __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.i: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.c.i
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.i
@@ -274,13 +274,13 @@ __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.c.s:
 	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.c.s
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.c.s
 
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.o: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.obj: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.obj
 
 # target to build an object file
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.c.o:
-	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.c.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.c.obj:
+	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.c.obj
 
 __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.i: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.c.i
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.i
@@ -298,13 +298,13 @@ __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.c.s:
 	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.c.s
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.c.s
 
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.o: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.obj: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.obj
 
 # target to build an object file
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.c.o:
-	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.c.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.c.obj:
+	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.c.obj
 
 __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.i: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.c.i
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.i
@@ -322,13 +322,13 @@ __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.c.s:
 	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.c.s
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.c.s
 
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.o: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.obj: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.obj
 
 # target to build an object file
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c.o:
-	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c.obj:
+	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c.obj
 
 __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.i: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c.i
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.i
@@ -346,13 +346,13 @@ __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c.s:
 	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c.s
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c.s
 
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.o: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.obj: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.obj
 
 # target to build an object file
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.c.o:
-	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.c.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.c.obj:
+	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.c.obj
 
 __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.i: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.c.i
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.i
@@ -370,13 +370,13 @@ __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.c.s:
 	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.c.s
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.c.s
 
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.o: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.obj: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.obj
 
 # target to build an object file
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.c.o:
-	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.c.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.c.obj:
+	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.c.obj
 
 __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.i: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.c.i
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.i
@@ -394,13 +394,13 @@ __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.c.s:
 	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.c.s
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.c.s
 
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.o: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.obj: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.obj
 
 # target to build an object file
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c.o:
-	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c.obj:
+	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c.obj
 
 __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.i: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c.i
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.i
@@ -418,13 +418,13 @@ __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c.s:
 	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c.s
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c.s
 
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.o: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.obj: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.obj
 
 # target to build an object file
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.c.o:
-	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.c.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.c.obj:
+	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.c.obj
 
 __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.i: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.c.i
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.i
@@ -442,13 +442,13 @@ __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.c.s:
 	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.c.s
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.c.s
 
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.o: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.obj: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.obj
 
 # target to build an object file
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c.o:
-	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c.obj:
+	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c.obj
 
 __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.i: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c.i
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.i
@@ -466,13 +466,13 @@ __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c.s:
 	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c.s
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c.s
 
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.o: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.obj: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.obj
 
 # target to build an object file
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.c.o:
-	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.c.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.c.obj:
+	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.c.obj
 
 __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.i: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.c.i
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.i
@@ -490,13 +490,13 @@ __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.c.s:
 	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.c.s
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.c.s
 
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.o: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.obj: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.obj
 
 # target to build an object file
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c.o:
-	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c.obj:
+	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c.obj
 
 __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.i: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c.i
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.i
@@ -514,13 +514,13 @@ __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c.s:
 	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c.s
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c.s
 
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.o: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.obj: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.obj
 
 # target to build an object file
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.c.o:
-	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.c.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.c.obj:
+	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.c.obj
 
 __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.i: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.c.i
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.i
@@ -538,13 +538,13 @@ __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.c.s:
 	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.c.s
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.c.s
 
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim_ex.o: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim_ex.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim_ex.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim_ex.obj: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim_ex.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim_ex.obj
 
 # target to build an object file
-__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim_ex.c.o:
-	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim_ex.c.o
-.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim_ex.c.o
+__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim_ex.c.obj:
+	cd /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build && $(MAKE) $(MAKESILENT) -f cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/build.make cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim_ex.c.obj
+.PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim_ex.c.obj
 
 __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim_ex.i: __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim_ex.c.i
 .PHONY : __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim_ex.i
@@ -571,58 +571,58 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... STM32_Drivers"
-	@echo "... __/__/Core/Src/system_stm32l4xx.o"
+	@echo "... __/__/Core/Src/system_stm32l4xx.obj"
 	@echo "... __/__/Core/Src/system_stm32l4xx.i"
 	@echo "... __/__/Core/Src/system_stm32l4xx.s"
-	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.o"
+	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.obj"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.i"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.s"
-	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.o"
+	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.obj"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.i"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.s"
-	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.o"
+	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.obj"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.i"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.s"
-	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.o"
+	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.obj"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.i"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.s"
-	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.o"
+	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.obj"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.i"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.s"
-	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.o"
+	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.obj"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.i"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.s"
-	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.o"
+	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.obj"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.i"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.s"
-	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.o"
+	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.obj"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.i"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.s"
-	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.o"
+	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.obj"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.i"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.s"
-	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.o"
+	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.obj"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.i"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.s"
-	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.o"
+	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.obj"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.i"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.s"
-	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.o"
+	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.obj"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.i"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.s"
-	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.o"
+	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.obj"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.i"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.s"
-	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.o"
+	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.obj"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.i"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.s"
-	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.o"
+	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.obj"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.i"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.s"
-	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.o"
+	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.obj"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.i"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.s"
-	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim_ex.o"
+	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim_ex.obj"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim_ex.i"
 	@echo "... __/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim_ex.s"
 .PHONY : help

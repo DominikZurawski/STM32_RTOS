@@ -11,6 +11,7 @@ set(CMAKE_MAKEFILE_DEPENDS
   "CMakeFiles/3.31.10/CMakeASMCompiler.cmake"
   "CMakeFiles/3.31.10/CMakeCCompiler.cmake"
   "CMakeFiles/3.31.10/CMakeSystem.cmake"
+  "/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/cmake/gcc-arm-none-eabi.cmake"
   "/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/cmake/stm32cubemx/CMakeLists.txt"
   "/usr/share/cmake/Modules/CMakeASMInformation.cmake"
   "/usr/share/cmake/Modules/CMakeCInformation.cmake"
@@ -27,17 +28,7 @@ set(CMAKE_MAKEFILE_DEPENDS
   "/usr/share/cmake/Modules/Internal/CMakeASMLinkerInformation.cmake"
   "/usr/share/cmake/Modules/Internal/CMakeCLinkerInformation.cmake"
   "/usr/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake"
-  "/usr/share/cmake/Modules/Platform/Linker/GNU.cmake"
-  "/usr/share/cmake/Modules/Platform/Linker/Linux-ASM.cmake"
-  "/usr/share/cmake/Modules/Platform/Linker/Linux-C.cmake"
-  "/usr/share/cmake/Modules/Platform/Linker/Linux-GNU-ASM.cmake"
-  "/usr/share/cmake/Modules/Platform/Linker/Linux-GNU-C.cmake"
-  "/usr/share/cmake/Modules/Platform/Linker/Linux-GNU.cmake"
-  "/usr/share/cmake/Modules/Platform/Linux-GNU-C.cmake"
-  "/usr/share/cmake/Modules/Platform/Linux-GNU.cmake"
-  "/usr/share/cmake/Modules/Platform/Linux-Initialize.cmake"
-  "/usr/share/cmake/Modules/Platform/Linux.cmake"
-  "/usr/share/cmake/Modules/Platform/UnixPaths.cmake"
+  "/usr/share/cmake/Modules/Platform/Generic.cmake"
   )
 
 # The corresponding makefile is:

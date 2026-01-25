@@ -1,5 +1,7 @@
 cmake_minimum_required(VERSION 3.22)
 
+set(CMAKE_SYSTEM_NAME Generic)
+set(CMAKE_SYSTEM_PROCESSOR arm)
 #
 # This file is generated only once,
 # and is not re-generated if converter is called multiple times.
@@ -58,6 +60,12 @@ enable_language(C ASM)
 # Create an executable object type
 add_executable(${CMAKE_PROJECT_NAME})
 
+# target_link_options(${PROJECT_NAME} PRIVATE 
+#     --specs=nosys.specs 
+#     -lc -lrdimon
+# )
+
+
 # Add STM32CubeMX generated sources
 add_subdirectory(cmake/stm32cubemx)
 
@@ -66,6 +74,12 @@ set_source_files_properties(
     "${CMAKE_SOURCE_DIR}/Core/Src/sysmem.c" 
     PROPERTIES HEADER_FILE_ONLY TRUE
 )
+
+# Wyklucz syscalls.c z listy źródeł
+# set_source_files_properties(
+#     "${CMAKE_SOURCE_DIR}/Core/Src/syscalls.c" 
+#     PROPERTIES HEADER_FILE_ONLY TRUE
+# )
 
 # Link directories setup
 target_link_directories(${CMAKE_PROJECT_NAME} PRIVATE
@@ -93,15 +107,11 @@ list(REMOVE_ITEM CMAKE_C_IMPLICIT_LINK_LIBRARIES ob)
 # Wskaż plik skryptu linkera
 set(LINKER_SCRIPT "${CMAKE_SOURCE_DIR}/STM32L476XX_FLASH.ld")
 
-# UWAGA: Używamy target_link_options zamiast add_link_options
 target_link_options(${CMAKE_PROJECT_NAME} PRIVATE
-    -T${LINKER_SCRIPT} 
+    # -T${LINKER_SCRIPT} 
     -Wl,-Map=${CMAKE_PROJECT_NAME}.map 
     -Wl,--gc-sections
-    --specs=nano.specs
     --specs=nosys.specs
-    
-    # Dodaj flagi procesora RÓWNIEŻ TUTAJ, bo linker musi wiedzieć o FPU
     -mcpu=cortex-m4
     -mthumb
     -mfpu=fpv4-sp-d16

@@ -72,11 +72,11 @@ include CMakeFiles/FreeRTOS_Projects.dir/flags.make
 CMakeFiles/FreeRTOS_Projects.dir/codegen:
 .PHONY : CMakeFiles/FreeRTOS_Projects.dir/codegen
 
-CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.o: CMakeFiles/FreeRTOS_Projects.dir/flags.make
-CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.o: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/main.c
-CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.o: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.o"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.o -MF CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.o.d -o CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.o -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/main.c
+CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.obj: CMakeFiles/FreeRTOS_Projects.dir/flags.make
+CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.obj: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/main.c
+CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.obj: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.obj"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.obj -MF CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.obj.d -o CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.obj -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/main.c
 
 CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.i"
@@ -86,11 +86,11 @@ CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.s"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/main.c -o CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.s
 
-CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.o: CMakeFiles/FreeRTOS_Projects.dir/flags.make
-CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.o: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/stm32l4xx_it.c
-CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.o: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.o"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.o -MF CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.o.d -o CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.o -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/stm32l4xx_it.c
+CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.obj: CMakeFiles/FreeRTOS_Projects.dir/flags.make
+CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.obj: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/stm32l4xx_it.c
+CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.obj: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.obj"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.obj -MF CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.obj.d -o CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.obj -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/stm32l4xx_it.c
 
 CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.i"
@@ -100,11 +100,11 @@ CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.s"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/stm32l4xx_it.c -o CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.s
 
-CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.o: CMakeFiles/FreeRTOS_Projects.dir/flags.make
-CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.o: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/stm32l4xx_hal_msp.c
-CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.o: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.o"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.o -MF CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.o.d -o CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.o -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/stm32l4xx_hal_msp.c
+CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.obj: CMakeFiles/FreeRTOS_Projects.dir/flags.make
+CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.obj: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/stm32l4xx_hal_msp.c
+CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.obj: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.obj"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.obj -MF CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.obj.d -o CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.obj -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/stm32l4xx_hal_msp.c
 
 CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.i"
@@ -114,11 +114,11 @@ CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.s"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/stm32l4xx_hal_msp.c -o CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.s
 
-CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.o: CMakeFiles/FreeRTOS_Projects.dir/flags.make
-CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.o: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/stm32l4xx_hal_timebase_tim.c
-CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.o: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.o"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.o -MF CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.o.d -o CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.o -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/stm32l4xx_hal_timebase_tim.c
+CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.obj: CMakeFiles/FreeRTOS_Projects.dir/flags.make
+CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.obj: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/stm32l4xx_hal_timebase_tim.c
+CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.obj: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.obj"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.obj -MF CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.obj.d -o CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.obj -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/stm32l4xx_hal_timebase_tim.c
 
 CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.i"
@@ -128,11 +128,11 @@ CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.s: cmake_
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.s"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/stm32l4xx_hal_timebase_tim.c -o CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.s
 
-CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.o: CMakeFiles/FreeRTOS_Projects.dir/flags.make
-CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.o: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/syscalls.c
-CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.o: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.o"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.o -MF CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.o.d -o CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.o -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/syscalls.c
+CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.obj: CMakeFiles/FreeRTOS_Projects.dir/flags.make
+CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.obj: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/syscalls.c
+CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.obj: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.obj"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.obj -MF CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.obj.d -o CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.obj -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/syscalls.c
 
 CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.i"
@@ -142,10 +142,10 @@ CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.s"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/syscalls.c -o CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.s
 
-CMakeFiles/FreeRTOS_Projects.dir/startup_stm32l476xx.s.o: CMakeFiles/FreeRTOS_Projects.dir/flags.make
-CMakeFiles/FreeRTOS_Projects.dir/startup_stm32l476xx.s.o: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/startup_stm32l476xx.s
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building ASM object CMakeFiles/FreeRTOS_Projects.dir/startup_stm32l476xx.s.o"
-	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/FreeRTOS_Projects.dir/startup_stm32l476xx.s.o -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/startup_stm32l476xx.s
+CMakeFiles/FreeRTOS_Projects.dir/startup_stm32l476xx.s.obj: CMakeFiles/FreeRTOS_Projects.dir/flags.make
+CMakeFiles/FreeRTOS_Projects.dir/startup_stm32l476xx.s.obj: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/startup_stm32l476xx.s
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building ASM object CMakeFiles/FreeRTOS_Projects.dir/startup_stm32l476xx.s.obj"
+	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/FreeRTOS_Projects.dir/startup_stm32l476xx.s.obj -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/startup_stm32l476xx.s
 
 CMakeFiles/FreeRTOS_Projects.dir/startup_stm32l476xx.s.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing ASM source to CMakeFiles/FreeRTOS_Projects.dir/startup_stm32l476xx.s.i"
@@ -155,11 +155,11 @@ CMakeFiles/FreeRTOS_Projects.dir/startup_stm32l476xx.s.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling ASM source to assembly CMakeFiles/FreeRTOS_Projects.dir/startup_stm32l476xx.s.s"
 	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -S /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/startup_stm32l476xx.s -o CMakeFiles/FreeRTOS_Projects.dir/startup_stm32l476xx.s.s
 
-CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.o: CMakeFiles/FreeRTOS_Projects.dir/flags.make
-CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.o: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/tasks.c
-CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.o: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.o"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.o -MF CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.o.d -o CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.o -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/tasks.c
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.obj: CMakeFiles/FreeRTOS_Projects.dir/flags.make
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.obj: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/tasks.c
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.obj: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.obj"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.obj -MF CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.obj.d -o CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.obj -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/tasks.c
 
 CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.i"
@@ -169,11 +169,11 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.s"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/tasks.c -o CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.s
 
-CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.o: CMakeFiles/FreeRTOS_Projects.dir/flags.make
-CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.o: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/queue.c
-CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.o: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.o"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.o -MF CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.o.d -o CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.o -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/queue.c
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.obj: CMakeFiles/FreeRTOS_Projects.dir/flags.make
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.obj: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/queue.c
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.obj: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.obj"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.obj -MF CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.obj.d -o CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.obj -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/queue.c
 
 CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.i"
@@ -183,11 +183,11 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.s"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/queue.c -o CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.s
 
-CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.o: CMakeFiles/FreeRTOS_Projects.dir/flags.make
-CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.o: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/list.c
-CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.o: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building C object CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.o"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.o -MF CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.o.d -o CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.o -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/list.c
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.obj: CMakeFiles/FreeRTOS_Projects.dir/flags.make
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.obj: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/list.c
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.obj: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building C object CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.obj"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.obj -MF CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.obj.d -o CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.obj -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/list.c
 
 CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.i"
@@ -197,11 +197,11 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.s"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/list.c -o CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.s
 
-CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.o: CMakeFiles/FreeRTOS_Projects.dir/flags.make
-CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.o: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/timers.c
-CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.o: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building C object CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.o"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.o -MF CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.o.d -o CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.o -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/timers.c
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.obj: CMakeFiles/FreeRTOS_Projects.dir/flags.make
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.obj: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/timers.c
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.obj: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building C object CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.obj"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.obj -MF CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.obj.d -o CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.obj -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/timers.c
 
 CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.i"
@@ -211,11 +211,11 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.s"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/timers.c -o CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.s
 
-CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.o: CMakeFiles/FreeRTOS_Projects.dir/flags.make
-CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.o: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/event_groups.c
-CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.o: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building C object CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.o"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.o -MF CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.o.d -o CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.o -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/event_groups.c
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.obj: CMakeFiles/FreeRTOS_Projects.dir/flags.make
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.obj: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/event_groups.c
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.obj: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building C object CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.obj"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.obj -MF CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.obj.d -o CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.obj -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/event_groups.c
 
 CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.i"
@@ -225,11 +225,11 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.s: cmake_for
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.s"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/event_groups.c -o CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.s
 
-CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.o: CMakeFiles/FreeRTOS_Projects.dir/flags.make
-CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.o: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c
-CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.o: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building C object CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.o"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.o -MF CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.o.d -o CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.o -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.obj: CMakeFiles/FreeRTOS_Projects.dir/flags.make
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.obj: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.obj: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building C object CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.obj"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.obj -MF CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.obj.d -o CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.obj -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c
 
 CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.i"
@@ -239,11 +239,11 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.s"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c -o CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.s
 
-CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.o: CMakeFiles/FreeRTOS_Projects.dir/flags.make
-CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.o: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c
-CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.o: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building C object CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.o"
-	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.o -MF CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.o.d -o CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.o -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.obj: CMakeFiles/FreeRTOS_Projects.dir/flags.make
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.obj: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.obj: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building C object CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.obj"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.obj -MF CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.obj.d -o CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.obj -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c
 
 CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.i"
@@ -255,79 +255,79 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.s
 
 # Object files for target FreeRTOS_Projects
 FreeRTOS_Projects_OBJECTS = \
-"CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.o" \
-"CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.o" \
-"CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.o" \
-"CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.o" \
-"CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.o" \
-"CMakeFiles/FreeRTOS_Projects.dir/startup_stm32l476xx.s.o" \
-"CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.o" \
-"CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.o" \
-"CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.o" \
-"CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.o" \
-"CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.o" \
-"CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.o" \
-"CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.o"
+"CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.obj" \
+"CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.obj" \
+"CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.obj" \
+"CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.obj" \
+"CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.obj" \
+"CMakeFiles/FreeRTOS_Projects.dir/startup_stm32l476xx.s.obj" \
+"CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.obj" \
+"CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.obj" \
+"CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.obj" \
+"CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.obj" \
+"CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.obj" \
+"CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.obj" \
+"CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.obj"
 
 # External object files for target FreeRTOS_Projects
 FreeRTOS_Projects_EXTERNAL_OBJECTS = \
-"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32l4xx.c.o" \
-"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.c.o" \
-"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim_ex.c.o" \
-"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.c.o" \
-"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.c.o" \
-"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c.o" \
-"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.c.o" \
-"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.c.o" \
-"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c.o" \
-"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.c.o" \
-"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.c.o" \
-"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c.o" \
-"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.c.o" \
-"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c.o" \
-"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.c.o" \
-"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c.o" \
-"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.c.o" \
-"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.c.o"
+"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32l4xx.c.obj" \
+"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.c.obj" \
+"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim_ex.c.obj" \
+"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.c.obj" \
+"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.c.obj" \
+"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c.obj" \
+"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.c.obj" \
+"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.c.obj" \
+"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c.obj" \
+"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.c.obj" \
+"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.c.obj" \
+"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c.obj" \
+"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.c.obj" \
+"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c.obj" \
+"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.c.obj" \
+"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c.obj" \
+"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.c.obj" \
+"/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.c.obj"
 
-FreeRTOS_Projects: CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.o
-FreeRTOS_Projects: CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.o
-FreeRTOS_Projects: CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.o
-FreeRTOS_Projects: CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.o
-FreeRTOS_Projects: CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.o
-FreeRTOS_Projects: CMakeFiles/FreeRTOS_Projects.dir/startup_stm32l476xx.s.o
-FreeRTOS_Projects: CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.o
-FreeRTOS_Projects: CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.o
-FreeRTOS_Projects: CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.o
-FreeRTOS_Projects: CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.o
-FreeRTOS_Projects: CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.o
-FreeRTOS_Projects: CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.o
-FreeRTOS_Projects: CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.o
-FreeRTOS_Projects: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32l4xx.c.o
-FreeRTOS_Projects: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.c.o
-FreeRTOS_Projects: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim_ex.c.o
-FreeRTOS_Projects: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.c.o
-FreeRTOS_Projects: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.c.o
-FreeRTOS_Projects: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c.o
-FreeRTOS_Projects: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.c.o
-FreeRTOS_Projects: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.c.o
-FreeRTOS_Projects: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c.o
-FreeRTOS_Projects: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.c.o
-FreeRTOS_Projects: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.c.o
-FreeRTOS_Projects: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c.o
-FreeRTOS_Projects: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.c.o
-FreeRTOS_Projects: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c.o
-FreeRTOS_Projects: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.c.o
-FreeRTOS_Projects: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c.o
-FreeRTOS_Projects: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.c.o
-FreeRTOS_Projects: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.c.o
-FreeRTOS_Projects: CMakeFiles/FreeRTOS_Projects.dir/build.make
-FreeRTOS_Projects: CMakeFiles/FreeRTOS_Projects.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Linking C executable FreeRTOS_Projects"
+FreeRTOS_Projects.elf: CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.obj
+FreeRTOS_Projects.elf: CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_it.c.obj
+FreeRTOS_Projects.elf: CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.obj
+FreeRTOS_Projects.elf: CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_timebase_tim.c.obj
+FreeRTOS_Projects.elf: CMakeFiles/FreeRTOS_Projects.dir/Core/Src/syscalls.c.obj
+FreeRTOS_Projects.elf: CMakeFiles/FreeRTOS_Projects.dir/startup_stm32l476xx.s.obj
+FreeRTOS_Projects.elf: CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.obj
+FreeRTOS_Projects.elf: CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.obj
+FreeRTOS_Projects.elf: CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.obj
+FreeRTOS_Projects.elf: CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.obj
+FreeRTOS_Projects.elf: CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.obj
+FreeRTOS_Projects.elf: CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c.obj
+FreeRTOS_Projects.elf: CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.obj
+FreeRTOS_Projects.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32l4xx.c.obj
+FreeRTOS_Projects.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.c.obj
+FreeRTOS_Projects.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim_ex.c.obj
+FreeRTOS_Projects.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.c.obj
+FreeRTOS_Projects.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.c.obj
+FreeRTOS_Projects.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c.obj
+FreeRTOS_Projects.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash.c.obj
+FreeRTOS_Projects.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ex.c.obj
+FreeRTOS_Projects.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_flash_ramfunc.c.obj
+FreeRTOS_Projects.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.c.obj
+FreeRTOS_Projects.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.c.obj
+FreeRTOS_Projects.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c.obj
+FreeRTOS_Projects.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.c.obj
+FreeRTOS_Projects.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma_ex.c.obj
+FreeRTOS_Projects.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.c.obj
+FreeRTOS_Projects.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c.obj
+FreeRTOS_Projects.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.c.obj
+FreeRTOS_Projects.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.c.obj
+FreeRTOS_Projects.elf: CMakeFiles/FreeRTOS_Projects.dir/build.make
+FreeRTOS_Projects.elf: CMakeFiles/FreeRTOS_Projects.dir/link.txt
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Linking C executable FreeRTOS_Projects.elf"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/FreeRTOS_Projects.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
-CMakeFiles/FreeRTOS_Projects.dir/build: FreeRTOS_Projects
+CMakeFiles/FreeRTOS_Projects.dir/build: FreeRTOS_Projects.elf
 .PHONY : CMakeFiles/FreeRTOS_Projects.dir/build
 
 CMakeFiles/FreeRTOS_Projects.dir/clean:
