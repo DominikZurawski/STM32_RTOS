@@ -11,6 +11,13 @@ CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.obj: /home/dominik/Dokumenty/Pr
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/projdefs.h \
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/task.h \
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/portmacro.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/Global.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_RTT_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW_ConfDefaults.h \
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Inc/main.h \
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Inc/stm32l4xx_hal_conf.h \
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h \
@@ -61,6 +68,20 @@ CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.obj: /home/dominik/Dokumenty/Pr
   /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdint.h
 
 CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.obj: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/stm32l4xx_hal_msp.c \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/FreeRTOS.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/FreeRTOSConfig.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/deprecated_definitions.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/mpu_wrappers.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/portable.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/projdefs.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/portmacro.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/Global.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_RTT_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW_ConfDefaults.h \
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Inc/main.h \
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Inc/stm32l4xx_hal_conf.h \
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h \
@@ -95,6 +116,7 @@ CMakeFiles/FreeRTOS_Projects.dir/Core/Src/stm32l4xx_hal_msp.c.obj: /home/dominik
   /usr/arm-none-eabi/include/sys/_intsup.h \
   /usr/arm-none-eabi/include/sys/_stdint.h \
   /usr/arm-none-eabi/include/sys/features.h \
+  /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdarg.h \
   /usr/lib/gcc/arm-none-eabi/15.2.0/include/stddef.h \
   /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdint.h
 
@@ -233,6 +255,13 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.obj: /home/d
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/task.h \
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/timers.h \
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/portmacro.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/Global.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_RTT_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW_ConfDefaults.h \
   /usr/arm-none-eabi/include/_ansi.h \
   /usr/arm-none-eabi/include/_newlib_version.h \
   /usr/arm-none-eabi/include/alloca.h \
@@ -251,6 +280,7 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/event_groups.c.obj: /home/d
   /usr/arm-none-eabi/include/sys/features.h \
   /usr/arm-none-eabi/include/sys/lock.h \
   /usr/arm-none-eabi/include/sys/reent.h \
+  /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdarg.h \
   /usr/lib/gcc/arm-none-eabi/15.2.0/include/stddef.h \
   /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdint.h
 
@@ -263,6 +293,13 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.obj: /home/dominik/D
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/portable.h \
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/projdefs.h \
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/portmacro.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/Global.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_RTT_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW_ConfDefaults.h \
   /usr/arm-none-eabi/include/_ansi.h \
   /usr/arm-none-eabi/include/_newlib_version.h \
   /usr/arm-none-eabi/include/alloca.h \
@@ -281,6 +318,7 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/list.c.obj: /home/dominik/D
   /usr/arm-none-eabi/include/sys/features.h \
   /usr/arm-none-eabi/include/sys/lock.h \
   /usr/arm-none-eabi/include/sys/reent.h \
+  /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdarg.h \
   /usr/lib/gcc/arm-none-eabi/15.2.0/include/stddef.h \
   /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdint.h
 
@@ -294,12 +332,20 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/projdefs.h \
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/task.h \
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/portmacro.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/Global.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_RTT_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW_ConfDefaults.h \
   /usr/arm-none-eabi/include/_newlib_version.h \
   /usr/arm-none-eabi/include/machine/_default_types.h \
   /usr/arm-none-eabi/include/stdint.h \
   /usr/arm-none-eabi/include/sys/_intsup.h \
   /usr/arm-none-eabi/include/sys/_stdint.h \
   /usr/arm-none-eabi/include/sys/features.h \
+  /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdarg.h \
   /usr/lib/gcc/arm-none-eabi/15.2.0/include/stddef.h \
   /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdint.h
 
@@ -313,6 +359,13 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.o
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/projdefs.h \
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/task.h \
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/portmacro.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/Global.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_RTT_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW_ConfDefaults.h \
   /usr/arm-none-eabi/include/_ansi.h \
   /usr/arm-none-eabi/include/_newlib_version.h \
   /usr/arm-none-eabi/include/alloca.h \
@@ -335,6 +388,7 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c.o
   /usr/arm-none-eabi/include/sys/lock.h \
   /usr/arm-none-eabi/include/sys/reent.h \
   /usr/arm-none-eabi/include/sys/string.h \
+  /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdarg.h \
   /usr/lib/gcc/arm-none-eabi/15.2.0/include/stddef.h \
   /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdint.h
 
@@ -349,6 +403,13 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.obj: /home/dominik/
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/queue.h \
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/task.h \
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/portmacro.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/Global.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_RTT_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW_ConfDefaults.h \
   /usr/arm-none-eabi/include/_ansi.h \
   /usr/arm-none-eabi/include/_newlib_version.h \
   /usr/arm-none-eabi/include/alloca.h \
@@ -371,6 +432,7 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/queue.c.obj: /home/dominik/
   /usr/arm-none-eabi/include/sys/lock.h \
   /usr/arm-none-eabi/include/sys/reent.h \
   /usr/arm-none-eabi/include/sys/string.h \
+  /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdarg.h \
   /usr/lib/gcc/arm-none-eabi/15.2.0/include/stddef.h \
   /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdint.h
 
@@ -386,6 +448,13 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.obj: /home/dominik/
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/task.h \
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/timers.h \
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/portmacro.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/Global.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_RTT_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW_ConfDefaults.h \
   /usr/arm-none-eabi/include/_ansi.h \
   /usr/arm-none-eabi/include/_newlib_version.h \
   /usr/arm-none-eabi/include/alloca.h \
@@ -408,6 +477,7 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/tasks.c.obj: /home/dominik/
   /usr/arm-none-eabi/include/sys/lock.h \
   /usr/arm-none-eabi/include/sys/reent.h \
   /usr/arm-none-eabi/include/sys/string.h \
+  /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdarg.h \
   /usr/lib/gcc/arm-none-eabi/15.2.0/include/stddef.h \
   /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdint.h
 
@@ -423,6 +493,13 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.obj: /home/dominik
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/task.h \
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/timers.h \
   /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/portmacro.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/Global.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_RTT_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW_ConfDefaults.h \
   /usr/arm-none-eabi/include/_ansi.h \
   /usr/arm-none-eabi/include/_newlib_version.h \
   /usr/arm-none-eabi/include/alloca.h \
@@ -441,6 +518,155 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.obj: /home/dominik
   /usr/arm-none-eabi/include/sys/features.h \
   /usr/arm-none-eabi/include/sys/lock.h \
   /usr/arm-none-eabi/include/sys/reent.h \
+  /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdarg.h \
+  /usr/lib/gcc/arm-none-eabi/15.2.0/include/stddef.h \
+  /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdint.h
+
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.c.obj: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.c \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/Global.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_RTT_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW_ConfDefaults.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Inc/stm32l4xx_hal_conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/CMSIS/Include/cmsis_compiler.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/CMSIS/Include/cmsis_gcc.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/CMSIS/Include/cmsis_version.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/CMSIS/Include/core_cm4.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/CMSIS/Include/mpu_armv7.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_tim.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_tim_ex.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_dma.h \
+  /usr/arm-none-eabi/include/_newlib_version.h \
+  /usr/arm-none-eabi/include/machine/_default_types.h \
+  /usr/arm-none-eabi/include/stdint.h \
+  /usr/arm-none-eabi/include/sys/_intsup.h \
+  /usr/arm-none-eabi/include/sys/_stdint.h \
+  /usr/arm-none-eabi/include/sys/features.h \
+  /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdarg.h \
+  /usr/lib/gcc/arm-none-eabi/15.2.0/include/stddef.h \
+  /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdint.h
+
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c.obj: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/FreeRTOS.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/FreeRTOSConfig.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/deprecated_definitions.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/list.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/mpu_wrappers.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/portable.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/projdefs.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/task.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/portmacro.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/Global.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_RTT_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW_ConfDefaults.h \
+  /usr/arm-none-eabi/include/_ansi.h \
+  /usr/arm-none-eabi/include/_newlib_version.h \
+  /usr/arm-none-eabi/include/machine/_default_types.h \
+  /usr/arm-none-eabi/include/machine/_types.h \
+  /usr/arm-none-eabi/include/machine/ieeefp.h \
+  /usr/arm-none-eabi/include/newlib.h \
+  /usr/arm-none-eabi/include/stdint.h \
+  /usr/arm-none-eabi/include/string.h \
+  /usr/arm-none-eabi/include/strings.h \
+  /usr/arm-none-eabi/include/sys/_intsup.h \
+  /usr/arm-none-eabi/include/sys/_locale.h \
+  /usr/arm-none-eabi/include/sys/_stdint.h \
+  /usr/arm-none-eabi/include/sys/_types.h \
+  /usr/arm-none-eabi/include/sys/cdefs.h \
+  /usr/arm-none-eabi/include/sys/config.h \
+  /usr/arm-none-eabi/include/sys/features.h \
+  /usr/arm-none-eabi/include/sys/lock.h \
+  /usr/arm-none-eabi/include/sys/reent.h \
+  /usr/arm-none-eabi/include/sys/string.h \
+  /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdarg.h \
+  /usr/lib/gcc/arm-none-eabi/15.2.0/include/stddef.h \
+  /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdint.h
+
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_RTT.c.obj: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_RTT.c \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_RTT_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_RTT.h \
+  /usr/arm-none-eabi/include/_ansi.h \
+  /usr/arm-none-eabi/include/_newlib_version.h \
+  /usr/arm-none-eabi/include/alloca.h \
+  /usr/arm-none-eabi/include/machine/_default_types.h \
+  /usr/arm-none-eabi/include/machine/_types.h \
+  /usr/arm-none-eabi/include/machine/ieeefp.h \
+  /usr/arm-none-eabi/include/machine/stdlib.h \
+  /usr/arm-none-eabi/include/newlib.h \
+  /usr/arm-none-eabi/include/stdint.h \
+  /usr/arm-none-eabi/include/stdlib.h \
+  /usr/arm-none-eabi/include/string.h \
+  /usr/arm-none-eabi/include/strings.h \
+  /usr/arm-none-eabi/include/sys/_intsup.h \
+  /usr/arm-none-eabi/include/sys/_locale.h \
+  /usr/arm-none-eabi/include/sys/_stdint.h \
+  /usr/arm-none-eabi/include/sys/_types.h \
+  /usr/arm-none-eabi/include/sys/cdefs.h \
+  /usr/arm-none-eabi/include/sys/config.h \
+  /usr/arm-none-eabi/include/sys/features.h \
+  /usr/arm-none-eabi/include/sys/lock.h \
+  /usr/arm-none-eabi/include/sys/reent.h \
+  /usr/arm-none-eabi/include/sys/string.h \
+  /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdarg.h \
+  /usr/lib/gcc/arm-none-eabi/15.2.0/include/stddef.h \
+  /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdint.h
+
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.c.obj: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.c \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/Global.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_RTT_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_RTT.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW_ConfDefaults.h \
+  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW_Int.h \
+  /usr/arm-none-eabi/include/_ansi.h \
+  /usr/arm-none-eabi/include/_newlib_version.h \
+  /usr/arm-none-eabi/include/alloca.h \
+  /usr/arm-none-eabi/include/machine/_default_types.h \
+  /usr/arm-none-eabi/include/machine/_types.h \
+  /usr/arm-none-eabi/include/machine/ieeefp.h \
+  /usr/arm-none-eabi/include/machine/stdlib.h \
+  /usr/arm-none-eabi/include/newlib.h \
+  /usr/arm-none-eabi/include/stdint.h \
+  /usr/arm-none-eabi/include/stdlib.h \
+  /usr/arm-none-eabi/include/string.h \
+  /usr/arm-none-eabi/include/strings.h \
+  /usr/arm-none-eabi/include/sys/_intsup.h \
+  /usr/arm-none-eabi/include/sys/_locale.h \
+  /usr/arm-none-eabi/include/sys/_stdint.h \
+  /usr/arm-none-eabi/include/sys/_types.h \
+  /usr/arm-none-eabi/include/sys/cdefs.h \
+  /usr/arm-none-eabi/include/sys/config.h \
+  /usr/arm-none-eabi/include/sys/features.h \
+  /usr/arm-none-eabi/include/sys/lock.h \
+  /usr/arm-none-eabi/include/sys/reent.h \
+  /usr/arm-none-eabi/include/sys/string.h \
+  /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdarg.h \
   /usr/lib/gcc/arm-none-eabi/15.2.0/include/stddef.h \
   /usr/lib/gcc/arm-none-eabi/15.2.0/include/stdint.h
 
@@ -452,6 +678,8 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.obj: /home/dominik
 /usr/arm-none-eabi/include/strings.h:
 
 /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/portable/GCC/ARM_CM4F/port.c:
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW_Int.h:
 
 /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/event_groups.h:
 
@@ -501,31 +729,53 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.obj: /home/dominik
 
 /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Inc/stm32l4xx_it.h:
 
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/stm32l4xx_hal_msp.c:
+
+/usr/arm-none-eabi/include/sys/string.h:
+
+/usr/lib/gcc/arm-none-eabi/15.2.0/include/stddef.h:
+
+/usr/lib/gcc/arm-none-eabi/15.2.0/include/stdarg.h:
+
+/usr/arm-none-eabi/include/sys/stdio.h:
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/CMSIS/Include/core_cm4.h:
+
+/usr/lib/gcc/arm-none-eabi/15.2.0/include/stdint.h:
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/portable.h:
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/CMSIS/Include/cmsis_compiler.h:
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/Global.h:
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/main.c:
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/CMSIS/Include/cmsis_gcc.h:
+
+/usr/arm-none-eabi/include/newlib.h:
+
 /usr/arm-none-eabi/include/machine/_time.h:
 
 /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h:
 
-/usr/arm-none-eabi/include/sys/select.h:
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h:
 
-/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h:
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.h:
 
-/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/queue.h:
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_RTT_Conf.h:
 
-/usr/arm-none-eabi/include/sys/config.h:
+/usr/arm-none-eabi/include/sys/_timespec.h:
 
-/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h:
-
-/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h:
-
-/usr/arm-none-eabi/include/_ansi.h:
-
-/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h:
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h:
 
 /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/portable/MemMang/heap_4.c:
 
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW_ConfDefaults.h:
+
 /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/CMSIS/Include/mpu_armv7.h:
 
-/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/CMSIS/Include/core_cm4.h:
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER.h:
 
 /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/CMSIS/Include/cmsis_version.h:
 
@@ -533,25 +783,9 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.obj: /home/dominik
 
 /usr/arm-none-eabi/include/_newlib_version.h:
 
-/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/CMSIS/Include/cmsis_gcc.h:
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.h:
 
-/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h:
-
-/usr/arm-none-eabi/include/newlib.h:
-
-/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/portable.h:
-
-/usr/lib/gcc/arm-none-eabi/15.2.0/include/stdint.h:
-
-/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/CMSIS/Include/cmsis_compiler.h:
-
-/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h:
-
-/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/main.c:
-
-/usr/arm-none-eabi/include/sys/string.h:
-
-/usr/lib/gcc/arm-none-eabi/15.2.0/include/stddef.h:
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h:
 
 /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/deprecated_definitions.h:
 
@@ -559,19 +793,11 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.obj: /home/dominik
 
 /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/list.h:
 
-/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h:
-
 /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h:
 
-/usr/arm-none-eabi/include/alloca.h:
-
-/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/stm32l4xx_hal_timebase_tim.c:
-
-/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h:
-
-/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h:
-
 /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/mpu_wrappers.h:
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.c:
 
 /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/projdefs.h:
 
@@ -581,13 +807,47 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.obj: /home/dominik
 
 /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h:
 
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h:
+
+/usr/arm-none-eabi/include/sys/cdefs.h:
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h:
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_RTT.h:
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h:
+
+/usr/arm-none-eabi/include/alloca.h:
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/stm32l4xx_hal_timebase_tim.c:
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h:
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h:
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_RTT.c:
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h:
+
+/usr/arm-none-eabi/include/sys/lock.h:
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/FreeRTOSConfig.h:
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h:
+
+/usr/arm-none-eabi/include/_ansi.h:
+
+/usr/arm-none-eabi/include/sys/select.h:
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h:
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/queue.h:
+
+/usr/arm-none-eabi/include/sys/config.h:
+
 /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h:
 
-/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Src/stm32l4xx_hal_msp.c:
-
-/usr/arm-none-eabi/include/sys/_timespec.h:
-
-/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h:
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c:
 
 /usr/arm-none-eabi/include/sys/_sigset.h:
 
@@ -599,13 +859,11 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.obj: /home/dominik
 
 /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_tim_ex.h:
 
-/usr/arm-none-eabi/include/sys/_stdint.h:
-
 /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Inc/stm32l4xx_hal_conf.h:
 
-/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_dma.h:
+/usr/arm-none-eabi/include/sys/_stdint.h:
 
-/usr/arm-none-eabi/include/machine/_types.h:
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_dma.h:
 
 /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/event_groups.c:
 
@@ -615,11 +873,15 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.obj: /home/dominik
 
 /usr/arm-none-eabi/include/sys/reent.h:
 
-/usr/arm-none-eabi/include/machine/_default_types.h:
-
 /usr/arm-none-eabi/include/machine/ieeefp.h:
 
-/usr/arm-none-eabi/include/sys/cdefs.h:
+/usr/arm-none-eabi/include/machine/_default_types.h:
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.c:
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.h:
+
+/usr/arm-none-eabi/include/machine/_types.h:
 
 /usr/arm-none-eabi/include/stdint.h:
 
@@ -629,22 +891,12 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.obj: /home/dominik
 
 /usr/arm-none-eabi/include/sys/_intsup.h:
 
-/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h:
-
 /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Core/Inc/main.h:
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h:
 
 /usr/arm-none-eabi/include/sys/_types.h:
 
 /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h:
 
 /usr/arm-none-eabi/include/sys/features.h:
-
-/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h:
-
-/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/FreeRTOSConfig.h:
-
-/usr/arm-none-eabi/include/sys/lock.h:
-
-/usr/lib/gcc/arm-none-eabi/15.2.0/include/stdarg.h:
-
-/usr/arm-none-eabi/include/sys/stdio.h:

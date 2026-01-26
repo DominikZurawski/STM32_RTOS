@@ -6,5 +6,25 @@
 
 #IncludeRegexTransform: 
 
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_RTT_Conf.h
+intrinsics.h
+-
+machine.h
+-
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_RTT.h
+SEGGER_RTT_Conf.h
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_RTT_Conf.h
+stdlib.h
+-
+stdarg.h
+-
+stdint.h
+-
+
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_RTT_ASM_ARMv7M.S
+SEGGER_RTT.h
+/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_RTT.h
+
 /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/startup_stm32l476xx.s
 

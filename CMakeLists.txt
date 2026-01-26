@@ -152,3 +152,18 @@ target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE
     "${FREERTOS_PORT}"
 )
 
+# 5. Ścieżki do SEGGER
+target_include_directories(${PROJECT_NAME} PRIVATE
+    "ThirdParty/Segger/Config"
+    "ThirdParty/Segger/OS"
+    "ThirdParty/Segger/SEGGER"
+)
+
+target_sources(${PROJECT_NAME} PRIVATE
+    "ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.c"
+    "ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c"
+    "ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.c"
+    "ThirdParty/Segger/SEGGER/SEGGER_RTT.c"
+    # Opcjonalnie, jeśli używamy ASM (szybsze):
+    "ThirdParty/Segger/SEGGER/SEGGER_RTT_ASM_ARMv7M.S" 
+)

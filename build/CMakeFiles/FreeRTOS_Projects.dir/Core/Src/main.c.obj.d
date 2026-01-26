@@ -50,6 +50,13 @@ CMakeFiles/FreeRTOS_Projects.dir/Core/Src/main.c.obj: \
  /usr/arm-none-eabi/include/sys/stdio.h \
  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/FreeRTOS.h \
  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/FreeRTOSConfig.h \
+ /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.h \
+ /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.h \
+ /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER.h \
+ /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/Global.h \
+ /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW_ConfDefaults.h \
+ /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.h \
+ /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_RTT_Conf.h \
  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/projdefs.h \
  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/portable.h \
  /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/include/deprecated_definitions.h \

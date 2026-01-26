@@ -430,6 +430,110 @@ ThirdParty/FreeRTOS/timers.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.s
 .PHONY : ThirdParty/FreeRTOS/timers.c.s
 
+ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.obj: ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.c.obj
+.PHONY : ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.obj
+
+# target to build an object file
+ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.c.obj
+.PHONY : ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.c.obj
+
+ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.i: ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.c.i
+.PHONY : ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.i
+
+# target to preprocess a source file
+ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.c.i
+.PHONY : ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.c.i
+
+ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.s: ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.c.s
+.PHONY : ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.s
+
+# target to generate assembly for a file
+ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.c.s
+.PHONY : ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.c.s
+
+ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.obj: ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c.obj
+.PHONY : ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.obj
+
+# target to build an object file
+ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c.obj
+.PHONY : ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c.obj
+
+ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.i: ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c.i
+.PHONY : ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.i
+
+# target to preprocess a source file
+ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c.i
+.PHONY : ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c.i
+
+ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.s: ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c.s
+.PHONY : ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.s
+
+# target to generate assembly for a file
+ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c.s
+.PHONY : ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c.s
+
+ThirdParty/Segger/SEGGER/SEGGER_RTT.obj: ThirdParty/Segger/SEGGER/SEGGER_RTT.c.obj
+.PHONY : ThirdParty/Segger/SEGGER/SEGGER_RTT.obj
+
+# target to build an object file
+ThirdParty/Segger/SEGGER/SEGGER_RTT.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_RTT.c.obj
+.PHONY : ThirdParty/Segger/SEGGER/SEGGER_RTT.c.obj
+
+ThirdParty/Segger/SEGGER/SEGGER_RTT.i: ThirdParty/Segger/SEGGER/SEGGER_RTT.c.i
+.PHONY : ThirdParty/Segger/SEGGER/SEGGER_RTT.i
+
+# target to preprocess a source file
+ThirdParty/Segger/SEGGER/SEGGER_RTT.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_RTT.c.i
+.PHONY : ThirdParty/Segger/SEGGER/SEGGER_RTT.c.i
+
+ThirdParty/Segger/SEGGER/SEGGER_RTT.s: ThirdParty/Segger/SEGGER/SEGGER_RTT.c.s
+.PHONY : ThirdParty/Segger/SEGGER/SEGGER_RTT.s
+
+# target to generate assembly for a file
+ThirdParty/Segger/SEGGER/SEGGER_RTT.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_RTT.c.s
+.PHONY : ThirdParty/Segger/SEGGER/SEGGER_RTT.c.s
+
+ThirdParty/Segger/SEGGER/SEGGER_RTT_ASM_ARMv7M.obj: ThirdParty/Segger/SEGGER/SEGGER_RTT_ASM_ARMv7M.S.obj
+.PHONY : ThirdParty/Segger/SEGGER/SEGGER_RTT_ASM_ARMv7M.obj
+
+# target to build an object file
+ThirdParty/Segger/SEGGER/SEGGER_RTT_ASM_ARMv7M.S.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_RTT_ASM_ARMv7M.S.obj
+.PHONY : ThirdParty/Segger/SEGGER/SEGGER_RTT_ASM_ARMv7M.S.obj
+
+ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.obj: ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.c.obj
+.PHONY : ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.obj
+
+# target to build an object file
+ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.c.obj
+.PHONY : ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.c.obj
+
+ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.i: ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.c.i
+.PHONY : ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.i
+
+# target to preprocess a source file
+ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.c.i
+.PHONY : ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.c.i
+
+ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.s: ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.c.s
+.PHONY : ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.s
+
+# target to generate assembly for a file
+ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.c.s
+.PHONY : ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.c.s
+
 startup_stm32l476xx.obj: startup_stm32l476xx.s.obj
 .PHONY : startup_stm32l476xx.obj
 
@@ -484,6 +588,19 @@ help:
 	@echo "... ThirdParty/FreeRTOS/timers.obj"
 	@echo "... ThirdParty/FreeRTOS/timers.i"
 	@echo "... ThirdParty/FreeRTOS/timers.s"
+	@echo "... ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.obj"
+	@echo "... ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.i"
+	@echo "... ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.s"
+	@echo "... ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.obj"
+	@echo "... ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.i"
+	@echo "... ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.s"
+	@echo "... ThirdParty/Segger/SEGGER/SEGGER_RTT.obj"
+	@echo "... ThirdParty/Segger/SEGGER/SEGGER_RTT.i"
+	@echo "... ThirdParty/Segger/SEGGER/SEGGER_RTT.s"
+	@echo "... ThirdParty/Segger/SEGGER/SEGGER_RTT_ASM_ARMv7M.obj"
+	@echo "... ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.obj"
+	@echo "... ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.i"
+	@echo "... ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.s"
 	@echo "... startup_stm32l476xx.obj"
 .PHONY : help
 
