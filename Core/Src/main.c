@@ -199,21 +199,29 @@ void SystemClock_Config(void)
 
 static void task1_handler(void* parameters)
 {
-    while(1)
-    {
-        printf("%s\n", (char*)parameters);
-        // taskYIELD();
-    }
+
+	char msg[100];
+
+	while(1)
+	{
+		snprintf(msg,100,"%s\n", (char*)parameters);
+		SEGGER_SYSVIEW_PrintfTarget(msg);
+		taskYIELD();
+	}
+
 }
+
 
 static void task2_handler(void* parameters)
 {
-    while(1)
-    {
-        printf("%s\n", (char*)parameters);
-        // taskYIELD();
+	char msg[100];
+	while(1)
+	{
+		snprintf(msg,100,"%s\n", (char*)parameters);
+		SEGGER_SYSVIEW_PrintfTarget(msg);
+		taskYIELD();
+	}
 
-    }
 }
 /* USER CODE END 4 */
 
