@@ -27,6 +27,7 @@ set(CMAKE_ASM_TARGET_INCLUDE_PATH
   "/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config"
   "/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/OS"
   "/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER"
+  "/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Rec"
   "/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/cmake/stm32cubemx/../../Core/Inc"
   "/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/cmake/stm32cubemx/../../Drivers/STM32L4xx_HAL_Driver/Inc"
   "/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/cmake/stm32cubemx/../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy"
@@ -50,6 +51,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/FreeRTOS/timers.c" "CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.obj" "gcc" "CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/FreeRTOS/timers.c.obj.d"
   "/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.c" "CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.c.obj" "gcc" "CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.c.obj.d"
   "/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c" "CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c.obj" "gcc" "CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c.obj.d"
+  "/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Rec/segger_uart.c" "CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Rec/segger_uart.c.obj" "gcc" "CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Rec/segger_uart.c.obj.d"
   "/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_RTT.c" "CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_RTT.c.obj" "gcc" "CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_RTT.c.obj.d"
   "/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.c" "CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.c.obj" "gcc" "CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.c.obj.d"
   )

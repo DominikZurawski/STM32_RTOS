@@ -157,6 +157,7 @@ target_include_directories(${PROJECT_NAME} PRIVATE
     "ThirdParty/Segger/Config"
     "ThirdParty/Segger/OS"
     "ThirdParty/Segger/SEGGER"
+    "ThirdParty/Segger/Rec" 
 )
 
 target_sources(${PROJECT_NAME} PRIVATE
@@ -164,6 +165,7 @@ target_sources(${PROJECT_NAME} PRIVATE
     "ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c"
     "ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.c"
     "ThirdParty/Segger/SEGGER/SEGGER_RTT.c"
+    "ThirdParty/Segger/Rec/segger_uart.c"
     # Opcjonalnie, jeśli używamy ASM (szybsze):
     "ThirdParty/Segger/SEGGER/SEGGER_RTT_ASM_ARMv7M.S" 
 )

@@ -28,6 +28,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Config/SEGGER_SYSVIEW_Conf.c.obj.d"
   "CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c.obj"
   "CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c.obj.d"
+  "CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Rec/segger_uart.c.obj"
+  "CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Rec/segger_uart.c.obj.d"
   "CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_RTT.c.obj"
   "CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_RTT.c.obj.d"
   "CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_RTT_ASM_ARMv7M.S.obj"

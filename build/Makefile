@@ -478,6 +478,30 @@ ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c.s
 .PHONY : ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c.s
 
+ThirdParty/Segger/Rec/segger_uart.obj: ThirdParty/Segger/Rec/segger_uart.c.obj
+.PHONY : ThirdParty/Segger/Rec/segger_uart.obj
+
+# target to build an object file
+ThirdParty/Segger/Rec/segger_uart.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Rec/segger_uart.c.obj
+.PHONY : ThirdParty/Segger/Rec/segger_uart.c.obj
+
+ThirdParty/Segger/Rec/segger_uart.i: ThirdParty/Segger/Rec/segger_uart.c.i
+.PHONY : ThirdParty/Segger/Rec/segger_uart.i
+
+# target to preprocess a source file
+ThirdParty/Segger/Rec/segger_uart.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Rec/segger_uart.c.i
+.PHONY : ThirdParty/Segger/Rec/segger_uart.c.i
+
+ThirdParty/Segger/Rec/segger_uart.s: ThirdParty/Segger/Rec/segger_uart.c.s
+.PHONY : ThirdParty/Segger/Rec/segger_uart.s
+
+# target to generate assembly for a file
+ThirdParty/Segger/Rec/segger_uart.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/FreeRTOS_Projects.dir/build.make CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Rec/segger_uart.c.s
+.PHONY : ThirdParty/Segger/Rec/segger_uart.c.s
+
 ThirdParty/Segger/SEGGER/SEGGER_RTT.obj: ThirdParty/Segger/SEGGER/SEGGER_RTT.c.obj
 .PHONY : ThirdParty/Segger/SEGGER/SEGGER_RTT.obj
 
@@ -594,6 +618,9 @@ help:
 	@echo "... ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.obj"
 	@echo "... ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.i"
 	@echo "... ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.s"
+	@echo "... ThirdParty/Segger/Rec/segger_uart.obj"
+	@echo "... ThirdParty/Segger/Rec/segger_uart.i"
+	@echo "... ThirdParty/Segger/Rec/segger_uart.s"
 	@echo "... ThirdParty/Segger/SEGGER/SEGGER_RTT.obj"
 	@echo "... ThirdParty/Segger/SEGGER/SEGGER_RTT.i"
 	@echo "... ThirdParty/Segger/SEGGER/SEGGER_RTT.s"

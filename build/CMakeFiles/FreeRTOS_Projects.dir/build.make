@@ -309,9 +309,23 @@ CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_RTT.c.s: cmake_
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_RTT.c.s"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_RTT.c -o CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_RTT.c.s
 
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Rec/segger_uart.c.obj: CMakeFiles/FreeRTOS_Projects.dir/flags.make
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Rec/segger_uart.c.obj: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Rec/segger_uart.c
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Rec/segger_uart.c.obj: CMakeFiles/FreeRTOS_Projects.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building C object CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Rec/segger_uart.c.obj"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Rec/segger_uart.c.obj -MF CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Rec/segger_uart.c.obj.d -o CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Rec/segger_uart.c.obj -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Rec/segger_uart.c
+
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Rec/segger_uart.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Rec/segger_uart.c.i"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Rec/segger_uart.c > CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Rec/segger_uart.c.i
+
+CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Rec/segger_uart.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Rec/segger_uart.c.s"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/Rec/segger_uart.c -o CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Rec/segger_uart.c.s
+
 CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_RTT_ASM_ARMv7M.S.obj: CMakeFiles/FreeRTOS_Projects.dir/flags.make
 CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_RTT_ASM_ARMv7M.S.obj: /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_RTT_ASM_ARMv7M.S
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building ASM object CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_RTT_ASM_ARMv7M.S.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building ASM object CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_RTT_ASM_ARMv7M.S.obj"
 	/usr/bin/arm-none-eabi-gcc $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_RTT_ASM_ARMv7M.S.obj -c /home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/ThirdParty/Segger/SEGGER/SEGGER_RTT_ASM_ARMv7M.S
 
 CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_RTT_ASM_ARMv7M.S.i: cmake_force
@@ -341,6 +355,7 @@ FreeRTOS_Projects_OBJECTS = \
 "CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c.obj" \
 "CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.c.obj" \
 "CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_RTT.c.obj" \
+"CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Rec/segger_uart.c.obj" \
 "CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_RTT_ASM_ARMv7M.S.obj"
 
 # External object files for target FreeRTOS_Projects
@@ -381,6 +396,7 @@ FreeRTOS_Projects.elf: CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Config
 FreeRTOS_Projects.elf: CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/OS/SEGGER_SYSVIEW_FreeRTOS.c.obj
 FreeRTOS_Projects.elf: CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_SYSVIEW.c.obj
 FreeRTOS_Projects.elf: CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_RTT.c.obj
+FreeRTOS_Projects.elf: CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/Rec/segger_uart.c.obj
 FreeRTOS_Projects.elf: CMakeFiles/FreeRTOS_Projects.dir/ThirdParty/Segger/SEGGER/SEGGER_RTT_ASM_ARMv7M.S.obj
 FreeRTOS_Projects.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Core/Src/system_stm32l4xx.c.obj
 FreeRTOS_Projects.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_tim.c.obj
@@ -402,7 +418,7 @@ FreeRTOS_Projects.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Driv
 FreeRTOS_Projects.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.c.obj
 FreeRTOS_Projects.elf: CMakeFiles/FreeRTOS_Projects.dir/build.make
 FreeRTOS_Projects.elf: CMakeFiles/FreeRTOS_Projects.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Linking C executable FreeRTOS_Projects.elf"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/dominik/Dokumenty/Projekty/STM32/FREERTOS/Workspace/FreeRTOS_Projects/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Linking C executable FreeRTOS_Projects.elf"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/FreeRTOS_Projects.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
